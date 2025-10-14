@@ -1,0 +1,14 @@
+name: Benchmark zstd:chunked performance
+on:
+  workflow_dispatch:
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Do the thing
+      run: |
+        sudo apt update
+        sudo apt install -y podman
+        podman --version
+
+        sh benchmark-all.sh

@@ -5,7 +5,7 @@ if [[ $# -ne 1 ]]; then
 	exit 1
 fi
 
-for d in $1/*.safetensors.d; do	
+for d in $1/safetensors/*.d; do	
 	f="${d::-2}"
 	cat $d/* > $f
 	rm -r $d

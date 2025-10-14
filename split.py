@@ -15,7 +15,6 @@ def splitSafetensorsTorch(safetensorsFileName, safetensorsIndex):
     tensors = load_file(safetensorsFileName)
 
     for tensorName in tensors:
-        print(f"splitting {tensorName}")
         tensor = {tensorName: tensors[tensorName]}
         
         path = join(splitDirName, tensorName)

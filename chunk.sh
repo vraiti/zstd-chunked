@@ -5,7 +5,7 @@ if [[ $# -ne 2 ]]; then
 	exit 1
 fi
 
-for f in $1/*.safetensors; do
+for f in $1/safetensors/*; do
 	mkdir $f.d
 	split -b $2 $f $f.d/chunk_ 
 	rm $f
